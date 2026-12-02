@@ -15,3 +15,4 @@
 - [ ] Checked affected pages in a browser.
 - [ ] Checked the layout at desktop and mobile widths.
 - [ ] Verified relevant links, images, and interactive behavior.
+
