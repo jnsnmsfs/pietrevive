@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Una raccolta di pensieri e meditazioni di San Francesco di Sales.">
+  <meta name="theme-color" content="#122a35">
+  <title>La saggezza spirituale di San Francesco di Sales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20343a;
+      --navy: #122a35;
+      --gold: #c99d5c;
+      --cream: #f7f4ed;
+      --muted: #6e7a78;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 125px; }
+    body { margin: 0; color: var(--ink); background: var(--cream); font: 15px/1.75 "DM Sans", Arial, sans-serif; }
+    a { color: inherit; }
+    header { padding: 64px 24px 58px; color: white; background: linear-gradient(rgba(18,42,53,.66), rgba(18,42,53,.78)), url("SFS.jfif") center 48% / cover no-repeat; text-align: center; }
+    .eyebrow { margin: 0 0 14px; color: #dfc18d; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; }
+    h1, h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; }
+    h1 { margin: 0 auto 15px; font-size: clamp(36px, 6vw, 58px); line-height: 1.12; }
+    header p:last-child { max-width: 650px; margin: auto; color: rgba(255,255,255,.78); }
+    nav { position: sticky; z-index: 3; top: 0; padding: 12px 20px; border-bottom: 1px solid #e6dfd1; background: rgba(255,255,255,.97); }
+    .navinner { max-width: 1100px; margin: auto; }
+    #search { width: 100%; padding: 10px 12px; border: 1px solid #d8d1c5; border-radius: 3px; color: var(--ink); font: inherit; }
+    #menu { display: flex; flex-wrap: wrap; gap: 7px 15px; margin-top: 10px; }
+    #menu a, .back-link { color: #52615f; font-size: 12px; text-decoration: none; }
+    #menu a:hover, .back-link:hover { color: var(--navy); text-decoration: underline; }
+    main { width: min(940px, calc(100% - 32px)); margin: 34px auto 64px; }
+    .intro, .theme { margin-bottom: 18px; padding: clamp(22px, 4vw, 36px); border: 1px solid #ebe5da; background: white; }
+    .intro h2, .theme h2 { margin: 0 0 14px; color: var(--navy); font-size: clamp(25px, 3.5vw, 34px); line-height: 1.25; }
+    .theme h3 { margin: 24px 0 10px; color: var(--navy); font-family: "Playfair Display", Georgia, serif; font-size: 22px; font-weight: 500; }
+    .theme p, .intro p { margin: 0 0 16px; }
+    .theme-intro { color: #53615f; }
+    .references { margin: 16px 0 0; color: var(--muted); font-size: 12px; }
+    .quote { margin: 14px 0; padding: 15px 18px; border-left: 3px solid var(--gold); background: var(--cream); }
+    .quote p { margin: 0 0 6px; }
+    .quote small { color: var(--muted); }
+    .notice { margin-top: 20px !important; padding: 12px 14px; border-left: 3px solid var(--gold); color: #53615f; background: var(--cream); font-size: 13px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    button { padding: 9px 14px; border: 1px solid var(--navy); border-radius: 2px; color: white; background: var(--navy); font: inherit; font-size: 12px; cursor: pointer; }
+    button:hover { background: #1c3c46; }
+    .back-link { display: inline-block; margin: 0 0 20px; }
+    .hidden { display: none; }
+    footer { padding: 22px; border-top: 1px solid #e6dfd1; color: var(--muted); text-align: center; font-size: 12px; }
+    @media (max-width: 600px) {
+      header { padding: 48px 20px 42px; }
+      nav { padding-inline: 12px; }
+      #menu { gap: 6px 12px; }
+    }
+    @media print {
+      nav, .actions, .back-link { display: none; }
+      body { background: white; }
+      main { width: 100%; margin: 0; }
+      .intro, .theme { break-inside: avoid; border: 0; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">Spiritualità salesiana · Sapienza per la vita quotidiana</p>
+  <h1>La saggezza spirituale<br>di San Francesco di Sales</h1>
+  <p>Parole di fede, equilibrio, mitezza e amore per Dio e per il prossimo. Una raccolta da leggere, meditare e trasformare in vita.</p>
+</header>
+<nav aria-label="Navigazione delle meditazioni">
+  <div class="navinner">
+    <input id="search" type="search" placeholder="Cerca una parola o una citazione…" aria-label="Cerca nelle meditazioni">
+    <div id="menu">
+      <a href="#introduzione">Introduzione</a><a href="#virtu">Virtù</a><a href="#equilibrio">Equilibrio</a><a href="#conversazione">Parole</a><a href="#devozione">Devozione</a><a href="#discernimento">Discernimento</a><a href="#paura">Paura</a><a href="#amicizia">Amicizia</a><a href="#mitezza">Mitezza</a><a href="#calunnia">Calunnia</a><a href="#umilta">Umiltà</a><a href="#giudizio">Giudizio</a><a href="#mondo">Vivere nel mondo</a><a href="#perfezione">Perfezione</a><a href="#presente">Presente</a><a href="#riposo">Riposo</a><a href="#sofferenza">Sofferenza</a><a href="#tentazione">Tentazione</a>
+    </div>
+  </div>
+</nav>
+<main>
+  <a class="back-link" href="index.html#blog">← Torna alle riflessioni</a>
+  <section class="intro searchable" id="introduzione">
+    <h2>Un itinerario di sapienza salesiana</h2>
+    <p>Questi pensieri di san Francesco di Sales sono tratti dalle sue lettere, omelie, conferenze e pubblicazioni. Anche quando sono estrapolate dal loro contesto più ampio, le citazioni offrono una sintesi preziosa della sua ricca riflessione sull’amore di Dio, sull’amore di sé, sull’amore del prossimo e sul creato.</p>
+    <p>Il fondamento di tutti gli scritti di Francesco di Sales è l’imitazione di ciò che Gesù ha chiamato il «comandamento più grande»: crescere nell’amore di Dio e del prossimo. Questo amore si rafforza attraverso la celebrazione dei sacramenti, la pratica della preghiera e l’unione della nostra volontà con quella di Dio, anche negli aspetti più ordinari della vita.</p>
+    <p>L’amore di Dio deve approfondire il nostro amore per il prossimo, che si manifesta soprattutto nella mitezza; l’amore del prossimo, a sua volta, deve approfondire il nostro amore per Dio, che si esprime in modo particolare nell’umiltà.</p>
+    <p>Scorri questa raccolta di pensieri, organizzati per temi. Fermati a riflettere, prega con queste parole e medita su di esse. Ritorna spesso a leggerle: potranno incoraggiarti, interrogarti, nutrire la tua fede e consolarti.</p>
+    <p class="notice">Questa pagina è stata ricostruita dai contenuti disponibili. Alcuni testi delle citazioni originali non erano recuperabili; i temi e i riferimenti rimasti sono conservati.</p>
+    <div class="actions"><button type="button" onclick="window.print()">Stampa le meditazioni</button><button type="button" onclick="document.getElementById('search').value='';filterQuotes()">Mostra tutto</button></div>
+  </section>
+
+  <section class="theme searchable" id="virtu">
+    <h2>La pratica delle virtù</h2>
+    <p class="theme-intro">Nel significato originario della parola, la virtù è forza: è la capacità e il mezzo per compiere il bene. È soprattutto la capacità di compierlo con gioia, anche quando si incontrano ostacoli. Le virtù sono più efficaci quando rispondono alle necessità di una relazione, di un compito, di un avvenimento o di una circostanza concreta. Il problema nasce quando ci ostiniamo a praticare una virtù «preferita» proprio nel momento in cui ne occorrerebbe un’altra.</p>
+    <p>Quasi metà dell’Introduzione alla vita devota di san Francesco di Sales è dedicata alle virtù. I suoi consigli ci aiutino a praticarle sempre meglio.</p>
+    <p class="references">Riferimenti: Introduzione alla vita devota, III, 1.</p>
+  </section>
+
+  <section class="theme searchable" id="equilibrio">
+    <h2>Equilibrio</h2>
+    <p class="theme-intro">L’eccessiva indulgenza verso se stessi e l’eccessiva rigidità hanno una cosa in comune: sono eccessi. Vivere agli estremi, in un senso o nell’altro, raramente favorisce una salute duratura, la felicità o la santità. La vera devozione, cioè il vero amore, si trova generalmente nell’equilibrio.</p>
+    <p class="references">Riferimenti: Sermoni, II, 13; XVII, 3; XIX, 2 · Lettere spirituali, V, 9 · Conferenze, IV, 1; IX.</p>
+  </section>
+
+  <section class="theme searchable" id="conversazione">
+    <h2>La conversazione e il potere delle parole</h2>
+    <p class="theme-intro">Quante volte abbiamo parlato soltanto per dire qualcosa, ottenendo l’effetto contrario? Quante volte abbiamo provocato rabbia o dolore non tanto per ciò che abbiamo detto, quanto per il modo in cui lo abbiamo detto? Le parole hanno un grande potere: possono guarire e rialzare, ma anche ferire e distruggere. Dio ci conceda la grazia e la sapienza di parlare gli uni con gli altri con semplicità, chiarezza e giustizia.</p>
+    <p class="references">Riferimenti: Sermoni, II, 13; VII, 9; XX, 2 · Lettere, I, 3; IV, 3 · Lettere spirituali, IV, 33 · Introduzione alla vita devota, III, 8; 30.</p>
+  </section>
+
+  <section class="theme searchable" id="devozione">
+    <h2>Devozione</h2>
+    <p class="theme-intro">Francesco di Sales riteneva che ogni cristiano fosse chiamato alla devozione. In parole semplici, la devozione è quell’atteggiamento che ci permette di osservare con frequenza, attenzione e prontezza i comandamenti e i consigli di Dio. È lo spirito che ci spinge ad amare Dio, noi stessi e gli altri con vitalità, entusiasmo e generosità. Ricordiamo: «Un santo triste è un triste santo».</p>
+    <p class="references">Riferimenti: Trattati, XII, 5 · Sermoni, XXI, 3 · Introduzione alla vita devota, I, 1-2.</p>
+  </section>
+
+  <section class="theme searchable" id="discernimento">
+    <h2>Discernimento</h2>
+    <p class="theme-intro">Che cosa mi chiede Dio in questo momento? Devo inviare quell’e-mail, riordinare la casa, terminare un progetto? Tutte queste cose, alcune o nessuna? Sono chiamato a dedicare più tempo alla preghiera personale, al volontariato, alla famiglia, al coniuge o a me stesso? Il discernimento è il cammino attraverso il quale cerchiamo di comprendere la volontà di Dio e di compiere scelte grandi e piccole alla sua luce. Alcune decisioni sono chiare; altre, soprattutto quelle che riguardano il modo concreto di fare il bene, richiedono attenzione e preghiera.</p>
+    <p class="references">Riferimenti: Trattati, VII, 6-7; 14; VIII, 11-14 · Lettere spirituali, IV, 9.</p>
+  </section>
+
+  <section class="theme searchable" id="paura">
+    <h2>Paura e ansia</h2>
+    <p class="theme-intro">Chi non ha mai provato ansia? La famiglia, gli amici, il lavoro, la salute e i sogni sono realtà importanti per noi. Paradossalmente, però, la paura e l’ansia spesso rendono ancora più difficile affrontare ciò che minaccia queste realtà. Senza ignorare i problemi, anche le situazioni più impegnative si affrontano meglio con calma, lucidità e fiducia in Dio.</p>
+    <p class="references">Riferimenti: Conferenze, XII · Lettere, IV, 13; VI, 6; 12 · Lettere spirituali, IV, 2 · Introduzione alla vita devota, IV, 11.</p>
+  </section>
+
+  <section class="theme searchable" id="amicizia">
+    <h2>Amicizia</h2>
+    <p class="theme-intro">«Un amico fedele è un rifugio sicuro: chi lo trova, trova un tesoro. Un amico fedele non ha prezzo, il suo valore non si può misurare. Un amico fedele è un rimedio che dà vita» (Siracide 6,14-16). Che benedizione poter essere accompagnati da veri amici! Essi ci incoraggiano, ci sostengono, ci correggono, ci guariscono, ci perdonano e camminano con noi. Ci vogliono bene.</p>
+    <p class="references">Riferimenti: Introduzione alla vita devota, III, 19; 22 · Trattati, III, 13; XI, 2 · Lettere spirituali, I, 8; II, 18 · Conferenze, IV.</p>
+  </section>
+
+  <section class="theme searchable" id="mitezza">
+    <h2>La pratica della mitezza</h2>
+    <p class="theme-intro">La mitezza è uno dei due grandi pilastri della spiritualità salesiana. Scaturisce dall’umiltà e, nello stesso tempo, ne rafforza la pratica. Se siamo sinceri con noi stessi, tratteremo noi stessi e gli altri con verità e delicatezza. Riflettiamo su questi pensieri: possano rafforzare il nostro desiderio e la nostra capacità di essere miti con tutti.</p>
+    <p class="references">Riferimenti: Introduzione alla vita devota, III, 8-9 · Sermoni, IV, 9; IX, 2 · Lettere spirituali, I, 6; II, 25; VI, 28.</p>
+  </section>
+
+  <section class="theme searchable" id="calunnia">
+    <h2>Pettegolezzo e calunnia</h2>
+    <p class="theme-intro">Il pettegolezzo e la calunnia sono attività alle quali tutti possono partecipare, ma con conseguenze devastanti. Spesso il bisogno di sminuire gli altri nasce dal desiderio di esaltare noi stessi a loro spese. Non sono divertimenti innocui: possono ferire profondamente e distruggere la reputazione e le relazioni.</p>
+    <p class="references">Riferimenti: Introduzione alla vita devota, III, 29-30.</p>
+  </section>
+
+  <section class="theme searchable" id="umilta">
+    <h2>La pratica dell’umiltà</h2>
+    <p class="theme-intro">L’umiltà è uno dei due grandi pilastri della spiritualità salesiana. Contrariamente a ciò che spesso si pensa, non consiste nello sminuirsi o nel disprezzarsi, ma nel vivere nella verità. E la verità è che davanti a Dio siamo peccatori e salvati, deboli e forti, feriti e guariti, timorosi e gioiosi; siamo creature finite, chiamate a vivere per sempre con Dio e gli uni con gli altri. Questa umiltà, questa verità, ci rende davvero liberi.</p>
+    <p class="references">Riferimenti: Lettere, VI, 19 · Lettere spirituali, III, 19; 43 · Sermoni, VIII, 3; XIII, 5; XIX, 3 · Conferenze, IX · Introduzione alla vita devota, III, 5.</p>
+  </section>
+
+  <section class="theme searchable" id="giudizio">
+    <h2>Giudicare gli altri</h2>
+    <p class="theme-intro">È facile giudicare le azioni e le intenzioni degli altri, soprattutto quando siamo insoddisfatti o a disagio con noi stessi. In quei momenti pretendiamo dagli altri standard elevatissimi, mentre troviamo facilmente giustificazioni per noi. Man mano che impariamo ad accoglierci e ad amarci, diventiamo più capaci di trattare gli altri con la stessa benevolenza.</p>
+    <p class="references">Riferimenti: Sermoni, II, 15 · Lettere spirituali, III, 1; V, 1 · Conferenze, IV, 2 · Introduzione alla vita devota, III, 28-29; 36.</p>
+  </section>
+
+  <section class="theme searchable" id="mondo">
+    <h2>Vivere nel mondo</h2>
+    <p class="theme-intro">Una vita devota non ci allontana dagli avvenimenti, dalle responsabilità e dalle circostanze quotidiane. Al contrario, cercare di vivere nella devozione ci dona uno sguardo illuminato dalla fede, che ci permette di accogliere più pienamente la realtà di ogni giorno.</p>
+    <p class="references">Riferimenti: Lettere, I, 5; II, 6; 10; III, 11; VI, 52 · Lettere spirituali, II, 6; 29; III, 15 · Trattati, II, 19; VIII, 14 · Sermoni, VII, 1; XVI, 4 · Introduzione alla vita devota, II, 8; III, 10.</p>
+  </section>
+
+  <section class="theme searchable" id="perfezione">
+    <h2>Il cammino verso la perfezione</h2>
+    <p class="theme-intro">Spesso viviamo con la convinzione, trasmessaci dagli altri o da noi stessi, di dover essere perfetti: nell’aspetto, nel modo di vestire, nel lavoro e nelle relazioni. Così finiamo per renderci infelici. Una spiritualità sana considera la perfezione più come un cammino che come un risultato. Il più grande ostacolo alla crescita è il rifiuto di riconoscere la nostra imperfezione. Quando sappiamo darle un nome e accoglierla, l’amore di Dio può perfezionarci, rafforzarci, convertirci e purificarci.</p>
+    <p class="references">Riferimenti: Conferenze, III; IV · Lettere, I, 5 · Lettere spirituali, I, 2; 8; IX, 6; II, 25.</p>
+  </section>
+
+  <section class="theme searchable" id="presente">
+    <h2>Vivere il momento presente</h2>
+    <p class="theme-intro">A volte sprechiamo molte energie soffermandoci sul passato o preoccupandoci del futuro. Altre volte immaginiamo come sarebbe vivere altrove o essere qualcun altro. Vivere il momento presente ci permette di rileggere il passato e prepararci al futuro, diventando ogni giorno ciò che Dio ci chiama a essere nelle circostanze concrete in cui ci troviamo.</p>
+    <p class="references">Riferimenti: Lettere, I, 5; IV, 1; VI, 19 · Trattati, IX, 7; XII, 6 · Sermoni, XII, 3; XIII, 7 · Conferenze, VIII · Introduzione alla vita devota, I, 3; II, 2; III, 29; 37.</p>
+  </section>
+
+  <section class="theme searchable" id="riposo">
+    <h2>Riposo e ricreazione</h2>
+    <p class="theme-intro">«Tutto lavoro e niente svago rendono Jack un ragazzo noioso». Non conosciamo molto di Jack, ma sappiamo che san Francesco di Sales riconosceva l’importanza del riposo e della ricreazione per la vita umana e spirituale.</p>
+    <p class="references">Riferimenti: Introduzione alla vita devota, III, 31.</p>
+  </section>
+
+  <section class="theme searchable" id="sofferenza">
+    <h2>L’esperienza della sofferenza</h2>
+    <p class="theme-intro">Vivere, amare ed essere umani significa anche incontrare la sofferenza. Il cristiano, come Cristo stesso, non è chiamato ad amare il dolore in quanto tale. È chiamato ad amare; e chi ama deve essere disposto a sopportare i propri limiti, le frustrazioni, le imperfezioni, le delusioni e le ferite del cuore, proprie e altrui. A volte la sofferenza più grande non nasce dal dolore stesso, ma dal tentativo di evitarlo a ogni costo. Francesco di Sales ci aiuta a riconoscere anche nella prova un invito alla guarigione, alla riconciliazione e all’amore.</p>
+    <div class="quote"><p>«Che cos’è il letto della tribolazione? È semplicemente la scuola dell’umiltà.»</p><small>Lettere spirituali, I, 8</small></div>
+    <div class="quote"><p>«Dio non permette mai che ci raggiunga una prova o una tentazione senza desiderare che ne ricaviamo un bene.»</p><small>Conferenze, XVII</small></div>
+    <div class="quote"><p>«La nostra miseria è il trono della misericordia di Dio.»</p><small>Lettere, VI, 12</small></div>
+    <div class="quote"><p>«Se la volontà di Dio è che i rimedi vincano la malattia, ringrazialo con umiltà; se invece vuole che la malattia prevalga sui rimedi, benedicilo con pazienza.»</p><small>Introduzione alla vita devota, III, 3</small></div>
+    <div class="quote"><p>«La volontà di Dio è presente nella malattia come nella salute.»</p><small>Trattati, IX, 10</small></div>
+    <div class="quote"><p>«Il cuore che ama veramente ama il beneplacito di Dio non soltanto nelle consolazioni, ma anche nelle afflizioni.»</p><small>Trattati, IX, 2</small></div>
+    <div class="quote"><p>«Molti sarebbero disposti ad accettare le afflizioni, purché non arrecassero loro alcun disagio.»</p><small>Introduzione alla vita devota, III, 3</small></div>
+    <div class="quote"><p>«Un’oncia di sofferenza paziente vale più di una libbra di azione.»</p><small>Sermoni, IX, 9</small></div>
+  </section>
+
+  <section class="theme searchable" id="tentazione">
+    <h2>Tentazione</h2>
+    <p class="theme-intro">Una delle battute più famose del comico Flip Wilson, pronunciata dal suo personaggio Geraldine, era: «È stato il diavolo a farmelo fare!». La frase, pur non essendo una riflessione teologica, richiama un’esperienza molto umana. Le tentazioni sono sollecitazioni, sentimenti, pensieri o impulsi che ci invitano a compiere il male o a omettere il bene. Esse rendono il peccato attraente, ma non sono peccato finché non vi acconsentiamo o non vi troviamo compiacimento. Possono persino ricordarci il bisogno della grazia di Dio e avvicinarci a lui, che ci ama, ci perdona, ci redime e ci ispira. Il diavolo non può costringerci: anche se indeboliti dal peccato originale, siamo chiamati a scegliere tra il peccato e la virtù.</p>
+    <div class="quote"><p>«Anche se la tentazione a commettere un peccato durasse per tutta la vita, non potrebbe renderci sgraditi a Dio, finché non ne proviamo piacere e non vi cediamo.»</p><small>Introduzione alla vita devota, IV, 3</small></div>
+    <div class="quote"><p>«Osserva bene: c’è differenza tra sentire la tentazione e acconsentirvi. Possiamo continuare a sentirla anche se ci dispiace.»</p><small>Introduzione alla vita devota, IV, 3</small></div>
+    <div class="quote"><p>«Finché siamo decisi a non compiacerci delle tentazioni, non possiamo offendere Dio.»</p><small>Introduzione alla vita devota, IV, 3</small></div>
+    <div class="quote"><p>«Anche se la nostra anima e il nostro corpo sono turbati, possiamo conservare la decisione di non acconsentire mai al peccato o alla tentazione.»</p><small>Introduzione alla vita devota, IV, 3</small></div>
+    <div class="quote"><p>«Dio permette grandi prove e tentazioni soltanto a coloro che desidera elevare a un amore puro ed eccellente.»</p><small>Introduzione alla vita devota, IV, 5</small></div>
+    <div class="quote"><p>«Dobbiamo resistere alle grandi tentazioni con coraggio invincibile: la vittoria che ne deriva è molto preziosa. Ma forse possiamo ricavare un profitto ancora maggiore resistendo alle piccole tentazioni.»</p><small>Introduzione alla vita devota, IV, 8</small></div>
+    <div class="quote"><p>«Come le grandi tentazioni superano le piccole per intensità, così le piccole superano di molto le grandi per numero. Perciò la vittoria sulle piccole è paragonabile a quella sulle grandi.»</p><small>Introduzione alla vita devota, IV, 8</small></div>
+    <div class="quote"><p>«Può essere facile non rubare i beni altrui, ma difficile non essere invidiosi o avidi. Può essere facile non testimoniare il falso in tribunale, ma difficile non dire bugie nelle conversazioni.»</p><small>Introduzione alla vita devota, IV, 8</small></div>
+    <div class="quote"><p>«Le piccole tentazioni alla collera, al sospetto, alla gelosia, all’invidia, alla vanità, alla frivolezza, alla doppiezza, alla finzione, all’inganno e ai pensieri impuri sono prove che anche la persona più devota e risoluta deve affrontare continuamente.»</p><small>Introduzione alla vita devota, IV, 8</small></div>
+    <div class="quote"><p>«Siamo pronti a combattere con coraggio le grandi tentazioni quando si presentano, ma dobbiamo difenderci con cura e diligenza anche da questi piccoli e deboli assalti.»</p><small>Introduzione alla vita devota, IV, 8</small></div>
+    <div class="quote"><p>«Le piccole tentazioni possono infastidirci, ma non possono farci del male, se siamo fermamente decisi a servire Dio.»</p><small>Introduzione alla vita devota, IV, 9</small></div>
+    <div class="quote"><p>«Rifletti talvolta su quali siano le tentazioni che più ti dominano. Dopo averle individuate, adotta uno stile di vita che si opponga ad esse nei pensieri, nelle parole e nelle azioni.»</p><small>Introduzione alla vita devota, IV, 10</small></div>
+  </section>
+</main>
+<footer>«Facciamo tutto per amore e niente per forza.» — San Francesco di Sales</footer>
+<script>
+  const search = document.getElementById('search');
+  const sections = [...document.querySelectorAll('.searchable')];
+  function filterQuotes() {
+    const query = search.value.trim().toLocaleLowerCase('it');
+    sections.forEach(section => {
+      section.classList.toggle('hidden', query !== '' && !section.innerText.toLocaleLowerCase('it').includes(query));
+    });
+  }
+  search.addEventListener('input', filterQuotes);
+</script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+:root {
+  --pdv-ink: #20343a;
+  --pdv-navy: #122a35;
+  --pdv-gold: #d3ad70;
+  --pdv-gold-text: #8a642d;
+  --pdv-cream: #f7f4ed;
+  --pdv-muted: #687774;
+  --pdv-serif: "Playfair Display", Georgia, serif;
+  --pdv-sans: "DM Sans", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body.parola-page { margin: 0; color: var(--pdv-ink); background: #fbfaf7; font-family: var(--pdv-sans); font-size: 15px; line-height: 1.7; }
+.pdv-container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+.pdv-topbar { position: relative; z-index: 1; display: flex; min-height: 74px; align-items: center; justify-content: space-between; gap: 20px; }
+.pdv-brand { display: inline-flex; align-items: center; gap: 11px; color: var(--pdv-navy); font-family: var(--pdv-serif); font-size: 16px; font-weight: 700; }
+.pdv-brand img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; }
+.pdv-brand span span { display: block; color: #78837f; font-family: var(--pdv-sans); font-size: 9px; font-weight: 600; letter-spacing: 1.7px; text-transform: uppercase; }
+.pdv-back { color: var(--pdv-navy); font-size: 11px; font-weight: 700; }
+.pdv-back:hover, .pdv-back:focus-visible { color: #8e6937; }
+.pdv-hero { position: relative; display: grid; min-height: 420px; align-items: center; overflow: hidden; color: #fff; background: var(--pdv-navy); }
+.pdv-hero::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,28,34,.76), rgba(10,28,34,.28)), url("hero-background.jpg") center 48% / cover no-repeat; content: ""; }
+.pdv-hero-inner { position: relative; z-index: 1; padding-top: 40px; padding-bottom: 48px; }
+.pdv-eyebrow { margin: 0 0 14px; color: var(--pdv-gold); font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+.pdv-hero h1 { max-width: 760px; margin: 0 0 15px; font-family: var(--pdv-serif); font-size: clamp(42px, 7vw, 76px); font-weight: 500; letter-spacing: -1.6px; line-height: 1.08; }
+.pdv-hero h1 em { color: #ead2a8; font-weight: 500; }
+.pdv-lead { max-width: 620px; margin: 0; color: rgba(255,255,255,.82); font-size: 15px; }
+.pdv-years { display: inline-flex; margin-top: 24px; padding: 8px 13px; border: 1px solid rgba(234,210,168,.55); color: #f5e9d4; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
+.parola-page .pdv-hero-inner { text-align: center; }
+.parola-page .pdv-hero h1, .parola-page .pdv-hero .pdv-lead { margin-right: auto; margin-left: auto; }
+.parola-page .pdv-topbar { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+.parola-page .pdv-brand { grid-column: 2; justify-self: center; }
+.parola-page .pdv-brand > span { text-align: center; }
+.parola-page .pdv-back { grid-column: 3; justify-self: end; color: #a1262e; }
+.parola-page .pdv-back:hover, .parola-page .pdv-back:focus-visible { color: #7f1d1d; }
+.pdv-section { padding: 72px 0 90px; }
+.pdv-section-heading { max-width: 640px; margin: 0 auto 34px; text-align: center; }
+.pdv-section-heading h2 { margin: 0 0 10px; color: var(--pdv-navy); font-family: var(--pdv-serif); font-size: clamp(30px, 4vw, 43px); font-weight: 500; line-height: 1.2; }
+.pdv-section-heading p { margin: 0; color: var(--pdv-muted); font-size: 13px; }
+.pdv-season-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 19px; }
+.pdv-season-card { position: relative; display: flex; min-height: 270px; flex-direction: column; justify-content: end; overflow: hidden; grid-column: span 2; color: #fff; background: var(--pdv-navy); isolation: isolate; text-align: center; }
+.pdv-season-card:nth-child(4) { grid-column: 2 / span 2; }
+.pdv-season-card img { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.pdv-season-card::after { position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, rgba(9,24,30,.78), rgba(9,24,30,.05)); content: ""; }
+.pdv-season-card:hover img, .pdv-season-card:focus-visible img { transform: scale(1.045); }
+.pdv-season-copy { width: 100%; padding: 24px; }
+.pdv-season-copy span { color: #ead2a8; font-size: 14px; font-weight: 700; letter-spacing: 1.3px; line-height: 1.3; text-transform: uppercase; }
+.pdv-season-copy h3 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.pdv-season-copy p { margin: 0; color: rgba(255,255,255,.79); font-size: 11px; }
+.pdv-card-arrow { position: absolute; top: 20px; right: 20px; display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid rgba(255,255,255,.65); border-radius: 50%; color: #fff; font-size: 17px; }
+.pdv-note { margin: 35px auto 0; padding: 18px 22px; border-left: 2px solid var(--pdv-gold); color: var(--pdv-muted); background: #f2eee5; font-size: 12px; }
+.pdv-note strong { color: var(--pdv-navy); }
+.pdv-footer { padding: 22px 0; border-top: 1px solid #e8e2d7; color: var(--pdv-muted); font-size: 11px; text-align: center; }
+.pdv-footer a { color: var(--pdv-navy); font-weight: 700; }
+
+.pdv-season-hero { min-height: 350px; align-items: end; }
+.pdv-season-hero::before { background-image: linear-gradient(0deg, rgba(10,28,34,.68), rgba(10,28,34,.12)), var(--season-image); background-position: center; background-size: cover; }
+.pdv-season-hero.pdv-advent-hero { min-height: 0; aspect-ratio: 1376 / 768; }
+.pdv-advent-hero .pdv-hero-inner { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.pdv-hero.pdv-artwork-hero { min-height: 0; aspect-ratio: var(--hero-aspect-ratio); align-items: stretch; }
+.pdv-hero.pdv-artwork-hero::before { background-image: var(--season-image); background-position: center; background-size: cover; }
+.pdv-artwork-hero .pdv-hero-inner { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.pdv-season-hero .pdv-hero-inner { text-align: center; }
+.pdv-season-hero h1 { margin-right: auto; margin-left: auto; font-size: clamp(39px, 6vw, 66px); }
+.pdv-season-hero .pdv-lead { margin-right: auto; margin-left: auto; }
+.pdv-season-content { padding-top: 56px; }
+.pdv-season-intro { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 27px; }
+.pdv-season-intro h2 { margin: 0; color: var(--pdv-navy); font-family: var(--pdv-serif); font-size: clamp(26px, 3.5vw, 36px); font-weight: 500; }
+.pdv-season-intro p { max-width: 450px; margin: 0; color: var(--pdv-muted); font-size: 12px; }
+.pdv-advent-intro { display: block; text-align: center; }
+.pdv-advent-intro p { margin: 8px auto 0; }
+.pdv-sunday-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.pdv-advent-sunday-grid { max-width: 900px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 0 auto; }
+.pdv-sunday-item { min-width: 0; }
+.pdv-sunday-card { position: relative; min-height: 166px; padding: 21px 20px; border: 1px solid #e7e1d6; background: #fff; }
+.pdv-sunday-card::before { position: absolute; top: 0; left: 20px; width: 34px; height: 2px; background: var(--pdv-gold); content: ""; }
+.pdv-sunday-card-featured { --sunday-poster: url("prima-domenica-avvento-logo.png"); box-sizing: border-box; height: 360px; min-height: 360px; grid-column: auto; isolation: isolate; padding: 0; border: 1px solid #e7e1d6; background-color: #f6edf1; }
+.pdv-sunday-card-second { --sunday-poster: url("seconda-domenica-avvento-logo.png"); }
+.pdv-sunday-card-third { --sunday-poster: url("terza-domenica-avvento-logo.png"); }
+.pdv-sunday-card-fourth { --sunday-poster: url("quarta-domenica-avvento-logo.png"); }
+.pdv-sunday-card-featured::before { position: absolute; z-index: 1; top: 41%; left: 50%; width: 14px; height: 30px; border-radius: 50% 50% 48% 48% / 65% 65% 35% 35%; background: radial-gradient(ellipse at 50% 70%, #fffbd4 0%, #ffd44f 34%, rgba(255, 135, 25, .72) 66%, rgba(255, 135, 25, 0) 100%); clip-path: polygon(50% 0, 68% 24%, 87% 49%, 88% 70%, 75% 88%, 50% 100%, 25% 88%, 12% 70%, 13% 48%, 32% 22%); content: ""; filter: blur(.6px) drop-shadow(0 0 7px rgba(255, 166, 42, .75)); mix-blend-mode: screen; animation: pdv-flame-flicker 1.15s ease-in-out infinite alternate; pointer-events: none; }
+.pdv-sunday-card-featured::after { position: absolute; z-index: -1; inset: 0; background-color: #f6edf1; background-image: var(--sunday-poster); background-position: center; background-repeat: no-repeat; background-size: contain; content: ""; }
+.pdv-sunday-item .pdv-sunday-homily-link { display: table; margin: 6px auto 0; }
+.pdv-sunday-note { margin: 12px 0 0; color: var(--pdv-muted); font-size: 11px; text-align: center; }
+@keyframes pdv-flame-flicker {
+  0% { opacity: .68; transform: translateX(-50%) rotate(-3deg) scale(.92, .96); }
+  50% { opacity: .94; transform: translateX(-50%) rotate(2deg) scale(1.08, 1.04); }
+  100% { opacity: .76; transform: translateX(-50%) rotate(-1deg) scale(.98, 1.08); }
+}
+.pdv-sunday-number { margin: 0 0 7px; color: #9a7a4e; font-size: 9px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
+.pdv-sunday-card h3 { margin: 0 0 13px; color: var(--pdv-navy); font-family: var(--pdv-serif); font-size: 19px; font-weight: 500; line-height: 1.3; }
+.pdv-slot { display: flex; align-items: center; gap: 8px; margin: 0; color: #74817e; font-size: 10px; }
+.pdv-slot::before { width: 7px; height: 7px; flex: 0 0 7px; border: 1px solid #c8b18b; border-radius: 50%; content: ""; }
+.pdv-publish-note { margin-top: 28px; padding: 19px 22px; background: var(--pdv-cream); color: var(--pdv-muted); font-size: 11px; }
+.pdv-publish-note strong { color: var(--pdv-navy); }
+.pdv-extra-link { display: inline-flex; margin-top: 22px; padding-bottom: 3px; border-bottom: 1px solid var(--pdv-gold); color: var(--pdv-navy); font-size: 11px; font-weight: 700; }
+.pdv-crown-link { display: table; margin: 12px auto 0; border-bottom-color: currentColor; color: #a1262e; font-size: 16px; }
+.pdv-crown-link:hover, .pdv-crown-link:focus-visible { color: #7f1d1d; }
+.pdv-homily { max-width: 860px; margin: 48px auto 0; padding: clamp(24px, 5vw, 48px); border: 1px solid #e7e1d6; background: #fff; }
+.pdv-homily-heading { margin-bottom: 34px; text-align: center; }
+.pdv-homily-heading h2 { margin: 0 0 10px; color: var(--pdv-gold-text); font-family: var(--pdv-serif); font-size: clamp(28px, 4vw, 40px); font-weight: 500; line-height: 1.2; text-transform: uppercase; }
+.pdv-homily-reference { margin: 0; color: var(--pdv-muted); font-size: 12px; font-style: italic; }
+.pdv-homily-body { max-width: 700px; margin: 0 auto; color: #53615f; font-size: 14px; line-height: 1.7; }
+.pdv-homily-body p { margin: 0 0 10px; }
+.pdv-homily-body h3 { margin: 36px 0 12px; color: var(--pdv-gold-text); font-family: var(--pdv-serif); font-size: 24px; font-weight: 500; line-height: 1.3; }
+.pdv-homily-body blockquote { margin: 20px 0; padding: 13px 20px; border-left: 3px solid var(--pdv-gold); color: var(--pdv-navy); background: var(--pdv-cream); font-family: var(--pdv-serif); font-size: 19px; font-style: italic; line-height: 1.55; }
+.pdv-homily-body ul { margin: 0 0 20px; padding-left: 22px; }
+.pdv-homily-body li + li { margin-top: 6px; }
+
+@media (max-width: 760px) {
+  .pdv-container { width: min(100% - 36px, 600px); }
+  .pdv-hero { min-height: 370px; }
+  .pdv-section { padding: 54px 0 66px; }
+  .pdv-season-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .pdv-season-card, .pdv-season-card:nth-child(4) { min-height: 230px; grid-column: auto; }
+  .pdv-season-card:last-child { grid-column: 1 / -1; }
+  .pdv-season-copy { padding: 18px; }
+  .pdv-season-copy h3 { font-size: 21px; }
+  .pdv-season-intro { align-items: start; flex-direction: column; gap: 8px; }
+  .pdv-sunday-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .pdv-sunday-card-featured { height: 300px; min-height: 300px; }
+}
+@media (max-width: 430px) {
+  .pdv-container { width: calc(100% - 28px); }
+  .pdv-topbar { min-height: 64px; }
+  .pdv-brand { font-size: 14px; }
+  .pdv-brand img { width: 36px; height: 36px; }
+  .pdv-back { font-size: 10px; }
+  .pdv-hero { min-height: 330px; }
+  .pdv-hero h1 { font-size: 39px; }
+  .pdv-season-grid { grid-template-columns: 1fr; }
+  .pdv-season-card, .pdv-season-card:nth-child(4), .pdv-season-card:last-child { min-height: 210px; grid-column: auto; }
+  .pdv-sunday-grid { grid-template-columns: 1fr; }
+  .pdv-advent-sunday-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .pdv-sunday-card-featured { height: 230px; min-height: 230px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pdv-season-card img { transition: none; }
+  .pdv-sunday-card-featured::before { animation: none; }
+}
