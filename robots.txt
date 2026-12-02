@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jnsnmsfs.github.io/pietrevive/sitemap.xml
