@@ -62,6 +62,12 @@ body.parola-page { margin: 0; color: var(--pdv-ink); background: #fbfaf7; font-f
 .pdv-season-hero h1 { margin-right: auto; margin-left: auto; color: #f3d28a; font-size: clamp(53px, 7vw, 86px); text-align: center; }
 .pdv-season-hero .pdv-lead { max-width: 620px; margin-right: auto; margin-left: auto; color: #fff; font-size: 16px; text-align: center; }
 .pdv-season-content { padding-top: 56px; }
+.pdv-natale-content { text-align: center; }
+.pdv-natale-content .pdv-season-intro { display: block; }
+.pdv-natale-content .pdv-season-intro h2 { color: #8e2430; }
+.pdv-natale-content .pdv-season-intro p { margin: 8px auto 0; color: #2f5d43; }
+.pdv-natale-content .pdv-sunday-card::before { left: 50%; transform: translateX(-50%); }
+.pdv-natale-content .pdv-slot { justify-content: center; }
 .pdv-season-intro { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 27px; }
 .pdv-season-intro h2 { margin: 0; color: var(--pdv-navy); font-family: var(--pdv-serif); font-size: clamp(26px, 3.5vw, 36px); font-weight: 500; }
 .pdv-season-intro p { max-width: 450px; margin: 0; color: var(--pdv-muted); font-size: 12px; }
