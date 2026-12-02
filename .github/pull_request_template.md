@@ -1,5 +1,17 @@
-## Sample Pull Request Template Description
+## Summary
 
-This is a sample pull request template. You can customize it to fit your project's needs.
+<!-- Describe the change and why it is needed. -->
 
-Don't forget to commit your template file to the repository so that it can be used for future pull requests!
+## Changes
+
+<!-- List the main pages, styles, or behaviors changed. -->
+
+## Preview
+
+<!-- Add screenshots for visual changes, if applicable. -->
+
+## Verification
+
+- [ ] Checked affected pages in a browser.
+- [ ] Checked the layout at desktop and mobile widths.
+- [ ] Verified relevant links, images, and interactive behavior.
