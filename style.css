@@ -57,9 +57,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .site-header .brand-name { display: none !important; }
 
 .hero { position: relative; display: flex; min-height: calc(100vh - 82px); min-height: calc(100svh - 82px); align-items: center; overflow: hidden; color: var(--white); background: #384642; }
-.hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.hero::before { position: absolute; inset: 0 5%; background: url("hero-background.jpg") center 51% / cover no-repeat; content: ""; }
+.hero-shade { position: absolute; z-index: 0; inset: 0; background: linear-gradient(90deg, rgba(10,28,34,.38) 0%, rgba(12,30,35,.5) 45%, rgba(12,30,35,.19) 100%), linear-gradient(0deg, rgba(8,22,28,.32), transparent 35%); }
 .hero-content { position: relative; z-index: 1; padding-top: 25px; text-align: center; }
-.hero-content-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 22px; color: #8e7654; font-size: 9px; font-weight: 700; letter-spacing: 1.9px; line-height: 1.4; text-transform: uppercase; }
 .eyebrow > span { display: inline-block; width: 25px; height: 1px; background: var(--gold); }
 .eyebrow-light { color: #e8dfd1; }
@@ -239,7 +239,8 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
   .container { width: calc(100% - 40px); }
   .section-pad { padding: 78px 0; }
   .hero { min-height: calc(100vh - 72px); min-height: calc(100svh - 72px); }
-  .hero-image { object-position: 58% center; }
+  .hero::before { background-position: 58% center; }
+  .hero-shade { background: linear-gradient(90deg, rgba(10,28,34,.82), rgba(12,30,35,.42)), linear-gradient(0deg, rgba(8,22,28,.36), transparent 45%); }
   .hero-content { padding-top: 0; }
   .hero .eyebrow { max-width: 270px; font-size: 8px; }
   h1 { font-size: clamp(49px, 13vw, 67px); }
