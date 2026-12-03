@@ -201,7 +201,7 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 .footer-verse p { margin: 12px 0 6px; color: white; font-family: var(--serif); font-size: 17px; line-height: 1.5; }
 .footer-verse small { color: var(--gold-light); font-size: 8px; letter-spacing: 1px; text-transform: uppercase; }
 .footer-bottom { display: flex; min-height: 46px; align-items: center; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.12); }
-.footer-bottom p, .footer-bottom a { margin: 0; color: rgba(255,255,255,.51); font-size: 9px; }
+.footer-bottom p, .footer-bottom a { margin: 0; color: rgba(255,255,255,.51); font-size: 11px; }
 
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
 .reveal.is-visible { opacity: 1; transform: translateY(0); }
@@ -274,7 +274,7 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
   .footer-main { grid-template-columns: 1fr 1.2fr 1.2fr; grid-template-areas: "explore about contacts"; gap: 24px 12px; padding-top: 32px; padding-bottom: 28px; }
   .footer-about > p { max-width: 330px; }
   .footer-bottom { min-height: 48px; gap: 10px; }
-  .footer-bottom p, .footer-bottom a { font-size: 8px; }
+  .footer-bottom p, .footer-bottom a { font-size: 10px; }
 }
 @media (max-width: 380px) {
   .container { width: calc(100% - 32px); }
