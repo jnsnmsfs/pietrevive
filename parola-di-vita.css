@@ -75,10 +75,25 @@ body.parola-page { margin: 0; color: var(--pdv-ink); background: #fbfaf7; font-f
 .pdv-centered-season-intro p { margin: 8px auto 0; }
 .pdv-quaresima-intro h2 { color: #713e8d; }
 .pdv-quaresima-intro p { color: #6e547b; }
+.pdv-centered-sunday-content .pdv-sunday-card { text-align: center; }
+.pdv-centered-sunday-content .pdv-sunday-card::before { left: 50%; transform: translateX(-50%); }
+.pdv-centered-sunday-content .pdv-slot { justify-content: center; }
+.pdv-quaresima-content .pdv-sunday-number, .pdv-quaresima-content .pdv-slot { color: #6e547b; }
+.pdv-quaresima-content .pdv-sunday-card h3 { color: #713e8d; }
+.pdv-quaresima-content .pdv-sunday-card::before { background-color: #713e8d; }
+.pdv-quaresima-content .pdv-slot::before { border-color: #6e547b; }
 .pdv-pasqua-intro h2 { color: #8c5a14; }
 .pdv-pasqua-intro p { color: #41664e; }
+.pdv-pasqua-content .pdv-sunday-number, .pdv-pasqua-content .pdv-slot { color: #41664e; }
+.pdv-pasqua-content .pdv-sunday-card h3 { color: #8c5a14; }
+.pdv-pasqua-content .pdv-sunday-card::before { background-color: #8c5a14; }
+.pdv-pasqua-content .pdv-slot::before { border-color: #41664e; }
 .pdv-ordinario-intro h2 { color: #2f5d43; }
 .pdv-ordinario-intro p { color: #62766b; }
+.pdv-ordinario-content .pdv-sunday-number, .pdv-ordinario-content .pdv-slot { color: #62766b; }
+.pdv-ordinario-content .pdv-sunday-card h3 { color: #2f5d43; }
+.pdv-ordinario-content .pdv-sunday-card::before { background-color: #2f5d43; }
+.pdv-ordinario-content .pdv-slot::before { border-color: #62766b; }
 .pdv-advent-intro { display: block; text-align: center; }
 .pdv-advent-intro h2 { color: #713e8d; }
 .pdv-advent-intro p { margin: 8px auto 0; }
