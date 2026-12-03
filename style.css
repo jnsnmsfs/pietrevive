@@ -104,15 +104,15 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 .about.section-pad { padding-top: 56px; }
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(55px, 9vw, 112px); }
 .about-image-wrap { position: relative; padding: 0 28px 28px 0; }
-.about-image { position: relative; z-index: 1; width: 100%; height: 530px; object-fit: cover; object-position: center; }
+.about-image { position: relative; z-index: 1; width: 100%; height: 530px; object-fit: contain; object-position: center; background: var(--cream); }
 .image-outline { position: absolute; right: 0; bottom: 0; width: 84%; height: 83%; border: 1px solid var(--gold); }
 .about-content { text-align: center; }
 .about-content .eyebrow { justify-content: center; margin-bottom: 17px; }
 .about-content h2 { margin-bottom: 19px; color: #2f5d43; font-size: clamp(36px, 4vw, 49px); }
 .body-copy { color: var(--muted); font-size: 12px; line-height: 1.9; }
 .about-content > .body-copy { max-width: 470px; margin: 0 auto 23px; }
-.values-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0 0 27px; }
-.values-list > div { display: flex; align-items: center; flex-direction: column; gap: 10px; text-align: center; }
+.values-list { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 0 0 27px; }
+.values-list > div { display: flex; align-items: center; justify-content: center; gap: 14px; text-align: left; }
 .value-icon { display: grid; flex: 0 0 50px; width: 50px; height: 50px; place-items: center; border: 1px solid #cddacf; border-radius: 50%; color: #2f5d43; background: #f3f7f3; font-family: var(--serif); font-size: 18px; }
 .values-list p { margin: 0; color: #78817e; font-size: 12px; line-height: 1.65; }
 .values-list strong { color: #2f5d43; font-size: 13px; }
