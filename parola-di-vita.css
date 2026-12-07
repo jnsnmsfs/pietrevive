@@ -138,6 +138,7 @@ body.parola-page { margin: 0; color: var(--pdv-ink); background: #fbfaf7; font-f
 .pdv-homily-body li + li { margin-top: 6px; }
 .pdv-feast-image { max-width: 700px; margin: 0 auto 38px; }
 .pdv-feast-image img { display: block; width: 100%; height: auto; }
+.feste-page .pdv-homily-body { text-align: justify; }
 
 @media (max-width: 760px) {
   .pdv-container { width: min(100% - 36px, 600px); }
