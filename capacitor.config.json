@@ -1,0 +1,17 @@
+{
+  "appId": "it.pietrevive.app",
+  "appName": "Pietre Vive",
+  "webDir": "www",
+  "backgroundColor": "#ffffff",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#122a35",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "backgroundColor": "#ffffff",
+      "style": "DARK"
+    }
+  }
+}
