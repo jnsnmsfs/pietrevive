@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pietre Vive</string>
+    <string name="title_activity_main">Pietre Vive</string>
+    <string name="package_name">it.pietrevive.app</string>
+    <string name="custom_url_scheme">it.pietrevive.app</string>
+</resources>

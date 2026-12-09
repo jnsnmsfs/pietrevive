@@ -4,7 +4,7 @@ Static site and Capacitor app for Android and iOS.
 
 ## Build the mobile app
 
-Prerequisites: Node.js 22 or newer; Android Studio and its Android SDK for Android builds; macOS with Xcode for iOS builds.
+Prerequisites: Node.js 24 or newer; Android Studio and its Android SDK for Android builds; macOS with Xcode for iOS builds.
 
 ```sh
 npm ci
