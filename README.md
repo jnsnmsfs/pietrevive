@@ -11,6 +11,7 @@ npm ci
 npm run build:web
 npx cap add android
 npx cap add ios
+npm run assets:generate
 npx cap sync
 ```
 
