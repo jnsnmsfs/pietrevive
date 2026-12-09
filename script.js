@@ -17,19 +17,25 @@ if ("IntersectionObserver" in window) {
 const prayerForm = document.querySelector("#prayer-form");
 const formMessage = document.querySelector("#form-message");
 
-prayerForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  formMessage.classList.remove("error");
+if (prayerForm && formMessage) {
+  prayerForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    formMessage.classList.remove("error");
 
-  if (!prayerForm.reportValidity()) {
-    formMessage.textContent = "Controlla i campi e riprova.";
-    formMessage.classList.add("error");
-    return;
-  }
+    if (!prayerForm.reportValidity()) {
+      formMessage.textContent = "Controlla i campi e riprova.";
+      formMessage.classList.add("error");
+      return;
+    }
 
-  const name = new FormData(prayerForm).get("name").trim();
-  formMessage.textContent = `Grazie, ${name}. Questa dimostrazione non invia la tua richiesta.`;
-  prayerForm.reset();
-});
+    const nameValue = new FormData(prayerForm).get("name");
+    const name = typeof nameValue === "string" ? nameValue.trim() : "";
+    formMessage.textContent = `Grazie${name ? `, ${name}` : ""}. Questa dimostrazione non invia la tua richiesta.`;
+    prayerForm.reset();
+  });
+}
 
-document.querySelector("#current-year").textContent = new Date().getFullYear();
+const currentYear = document.querySelector("#current-year");
+if (currentYear) {
+  currentYear.textContent = new Date().getFullYear();
+}
