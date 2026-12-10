@@ -146,7 +146,6 @@ body.parola-page { margin: 0; color: var(--pdv-ink); background: #fbfaf7; font-f
   .pdv-section { padding: 54px 0 66px; }
   .pdv-season-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .pdv-season-card, .pdv-season-card:nth-child(4) { min-height: 230px; grid-column: auto; }
-  .pdv-season-card:last-child { grid-column: 1 / -1; }
   .pdv-season-copy { padding: 18px; }
   .pdv-season-intro { align-items: start; flex-direction: column; gap: 8px; }
   .pdv-sunday-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -163,8 +162,7 @@ body.parola-page { margin: 0; color: var(--pdv-ink); background: #fbfaf7; font-f
   .pdv-hero h1 { font-size: 39px; }
   .pdv-season-hero h1 { font-size: clamp(49px, 13vw, 67px); }
   .pdv-season-hero .pdv-lead { max-width: 320px; font-size: 14px; }
-  .pdv-season-grid { grid-template-columns: 1fr; }
-  .pdv-season-card, .pdv-season-card:nth-child(4), .pdv-season-card:last-child { min-height: 210px; grid-column: auto; }
+  .pdv-season-card, .pdv-season-card:nth-child(4) { min-height: 210px; grid-column: auto; }
   .pdv-sunday-grid { grid-template-columns: 1fr; }
   .pdv-advent-sunday-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 }
